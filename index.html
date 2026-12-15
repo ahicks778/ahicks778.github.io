@@ -1,229 +1,112 @@
-<!DOCTYPE HTML>
-<!--
-	Dimension by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<!-- 	This is the "Head" of the HTML document.
-		It contains information that isn't displayed on the actual page, but is useful
-		for the web browser when loading the page	
-	-->
-	<head>
-		<!-- This is the title of the page. It is the text that appears inside this pages tab in your web browser -->
-		<title>Andy Hicks Personal Website</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<!-- 	This links to this page's CSS, which is contained in the folder assets/css and the file main.css.
-			 If you want to edit the styling of this page, you should edit the file assets/css/main.css
-			 If you have a new CSS file you'd like to add with custom styling, you should link to it here using:
-			 <link rel="stylesheet" href="assets/css/my-new-css-file.css"/> 
-		-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!-- 	In the case that the user's browser does not support JavaScript (unlikely, but possible), the page
-			will load a separate set of CSS stylings from the file assets/css/noscript.css
-			Any HTML contained inside <noscript></noscript> tags will be loaded in the event that JavaScript is not
-			available. 
-		-->
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<!-- The body is the location where your site's content will go -->
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andy Hicks | Astronomy PhD Candidate</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
 
-			<!-- This "div" wraps around all of our content and just changes how things are layed out -->
-			<div id="wrapper">
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#hero" class="nav-logo">Andy Hicks</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-					<!-- This is where the content that appears on page load exists -->
-					<header id="header">
-						<!-- This is the main content of the front page -->
-						<div class="content">
-							<div class="inner">
-								<!-- Here is a heading where you can put your name -->
-								<h1>
-									Andy Hicks
-								</h1>
-								<!-- 	Here is an image where you can put a picture of you. 
-									You can change the width and height attributes below to change how large
-									your image is.
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <h1>Andy Hicks</h1>
+    <p class="subtitle">Astronomy PhD Candidate at Yale University</p>
+    <p class="tagline">Studying dwarf galaxy formation and evolution using resolved star kinematics</p>
+    <div class="hero-links">
+      <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      <a href="#cv" class="btn btn-secondary">View CV</a>
+    </div>
+  </div>
+</section>
 
-									Try adding "border-radius: 50%;" to the style attribute.
-								-->
-								<img src="images/CoolPic.png" style="width:410px; height:300px; object-fit: cover;">
-								<!-- 	Here is a paragraph where you can put your position and institution, or
-									a short line about yourself.
-								-->
-								<p>
-									PhD Student <br> Yale Astronomy
-								</p>
-								<!-- Here is a paragraph where you can put a link to your CV -->
-								
-								<p>
-									<!-- Note you will want to change where this points to! -->
-									<a href="images/Astronomy.jpg" target="_blank">Curriculum Vitae</a>
-								</p>
-							</div>
-						</div>
-						<!-- This is the navigation menu -->
-						<nav>
-							<!-- This element makes an "Unordered List" -->
-							<ul>
-								<!-- This is a "List Item" -->
-								<li>
-									<!-- 	Note that this links to #about, which will move the page to wherever
-										the element with the id "about" exists.
-									-->
-									<a href="#about">About Me</a>
-								</li>
-								<li>
-									<a href="#research">Research</a>
-								</li>
-								<li>
-									<a href="#community">Community</a>
-								</li>
-								<li>
-									<a href="#contact">Contact</a>
-								</li>
-								<!-- 	You can add another button to your navigation menu by adding
-									another List Item with a link inside of it.
-								-->
-								<!-- <li>
-									<a href="images/Astronomy.jpg">My CV</a>
-								</li> -->
-							</ul>
-						</nav>
-					</header>
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="section-content">
+    <p>
+      I am a PhD candidate in the Department of Astronomy at Yale University.
+      My research focuses on understanding how dwarf galaxies form and evolve
+      over cosmic time, using resolved stellar kinematics to probe their
+      structure, dynamics, and dark matter content.
+    </p>
+    <p>
+      <!-- Add 2-3 more sentences here about your background, interests,
+           what drew you to astronomy, or anything else you'd like to share. -->
+    </p>
+  </div>
+</section>
 
-					<!-- These are the "cards" that appear when you click the buttons on the main page -->
-					<div id="main">
-						<!-- 	Here is the "About Me" card. Note it has the id "about", which the previous 
-							button links to.
-						-->
-						<article id="about">
-							<h2 class="major">About Me</h2>
-							Hi Im Andy! A former submarine veteran and current Astronomy PhD student.
+<!-- RESEARCH -->
+<section id="research" class="section section-alt">
+  <h2>Research</h2>
+  <div class="section-content">
+    <div class="research-item">
+      <h3>Dwarf Galaxy Formation & Evolution</h3>
+      <p>
+        I use resolved star kinematics to study how dwarf galaxies form and
+        evolve, with the goal of better understanding small-scale structure
+        formation and the role of dark matter in low-mass systems.
+      </p>
+    </div>
 
-							<!-- Here is an image that you can customize for this page -->
-							<span class="image main">
-								<img src="images/MeVolcano.jpg" alt=""/>
-							</span>
-							<p>
-								<!-- Items contained in <b> tags are bolded! -->
-								
-								<b>Education:</b>
-								Physics & Mathematics BA from CU Boulder
-							</p>
-							<p>
-								<b>Research Interests:</b>
-								I study dwarf galaxies and am particulary interested in what we can learn from their internal dynamics.
-							</p>
-							<p>
-								<b>Publications:</b> <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0009-0004-5525-9500&sort=date+desc">ADS link</a>
-							</p>
-						</article>
+    <div class="research-item">
+      <!-- Placeholder: add a second project or a publication list here -->
+      <h3>Publications</h3>
+      <ul class="pub-list">
+        <li>
+          <!-- Example format:
+          <strong>Hicks, A.</strong> et al. (2026). "Title of Paper."
+          <em>Journal Name</em>. <a href="#">[link]</a>
+          -->
+          <em>Publications coming soon — check back for updates.</em>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-						<!-- Here is the "Research" card. -->
-						<article id="research">
-							<h2 class="major">Research</h2>
-							<span class="image main">
-								<img src="images/pic02.jpg" alt=""/>
-							</span>
-							<p>
-								<!-- 	A <br> tag puts in a break so that the text that follows it displays on
-									the next line.
-								-->
-								<b>Perspective Roation</b><br>  Perspective
-							rotation is the introduction of an apparent radial velocity gradient across a given stellar system, arising solely
-							from an object’s proper motion and angular extent. We systematically analyze the role perspective rotation plays in the Milky Way 
-							satellite population using data from the Keck/DEIMOS stellar archive.
-							</p>
-							<p>
-								<b>Radial Velocity Gradients</b><br>
-							</p>
-						</article>
+<!-- CV -->
+<section id="cv" class="section">
+  <h2>Curriculum Vitae</h2>
+  <div class="section-content cv-content">
+    <p>You can download my full CV below.</p>
+    <a href="cv.pdf" class="btn btn-primary" download>Download CV (PDF)</a>
+    <!-- Upload a file named cv.pdf to your repo for this link to work -->
+  </div>
+</section>
 
-						<!-- Here is the "Community" card. -->
-						<article id="community">
-							<h2 class="major">Community</h2>
-							<span class="image main">
-								<img src="images/pic03.jpg" alt=""/>
-							</span>
-							<p>
-								<b>Teaching:</b>
-					        Undergraduate and Graduate TA for various courses including: (Physics I, Physics II, Classical Mechanics, Introductory Astronomy, Obersvational Astronomy,
-								Physical Processes in Astronomy).
-							
-							</p>
-							<p>
-								<b>Outreach:</b>
-							Volunteer math tutor in the New Haven school district through MATH COUNTS.
-							</p>
-						</article>
+<!-- CONTACT -->
+<section id="contact" class="section section-alt">
+  <h2>Contact</h2>
+  <div class="section-content contact-content">
+    <p>Feel free to reach out — I'm always happy to connect.</p>
+    <div class="contact-links">
+      <a href="mailto:andrew.hicks@yale.edu">Email</a>
+      <a href="https://github.com/ahicks7778" target="_blank" rel="noopener">GitHub</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn <span class="placeholder-note">(add your URL)</span></a>
+    </div>
+  </div>
+</section>
 
-						<!-- Here is a the "Contact" card. -->
-						<article id="contact">
-							<h2 class="major">Contact</h2>
-							<p> 
-								<b>Email:</b> andrew.hicks@yale.edu
-							</p>
-							<p> 
-								<b>Address:</b> 219 Prospect Street New Haven, Connecticut 06511
-							</p>
+<footer class="footer">
+  <p>&copy; 2026 Andy Hicks. Built with care.</p>
+</footer>
 
-							<!-- 	Here are the fancy icons that link to your social media.
-								These icons are rendered using Font Awesome fonts, and you can find more icons
-								here: https://fontawesome.com/icons
-							-->
-							<ul class="icons">
-								<!-- The Instagram icon -->
-								<li>
-									<a href="https://github.com/ahicks778" class="icon fa-instagram">
-										<span class="label">Instagram</span>
-									</a>
-								</li>
-								<!-- The GitHub icon -->
-								<li>
-									<a href="#" class="icon fa-github">
-										<span class="label">GitHub</span>
-									</a>
-								</li>
-								<!-- 	We can add a new icon by searching on the Font Awesome website
-									for the correct class name and inserting it as a new list item.
-
-									We found "envelope" here: https://fontawesome.com/icons/envelope
-								-->
-								<!-- <li>
-									<a href="#" class="icon fa-envelope">
-										<span class="label">Email</span>
-									</a>
-								</li> -->
-							</ul>
-						</article>
-					</div>
-
-					<!-- This is the footer that appears at the bottom of the page -->
-					<footer id="footer">
-						<!-- 	You can change "Untitled" to your name to show everyone that
-							this is your work.
-						-->
-						<p class="copyright">&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
-
-			</div>
-
-			<!--	This is the background image of the site.
-				All configuration of the background is done with CSS.
-				Look in the file assets/css/main.css and search for "#bg" to
-				see how this element is styled. Look for comments pointing 
-				to where you can set a new background image.
-			-->
-			<div id="bg"></div>
-
-			<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+</body>
 </html>
