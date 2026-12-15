@@ -234,6 +234,24 @@ a:hover {
   color: var(--gray);
 }
 
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.skills-grid h4 {
+  color: var(--navy);
+  margin-bottom: 0.4rem;
+  font-size: 1.05rem;
+}
+
+.skills-grid p {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+
 /* CV */
 .cv-content {
   text-align: left;
