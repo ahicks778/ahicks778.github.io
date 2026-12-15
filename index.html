@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Andy Hicks | Astronomy PhD Candidate</title>
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -14,10 +15,10 @@
   <div class="nav-container">
     <a href="#hero" class="nav-logo">Andy Hicks</a>
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#cv">CV</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#research" class="nav-link">Research</a></li>
+      <li><a href="#cv" class="nav-link">CV</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -25,6 +26,7 @@
 <!-- HERO -->
 <section id="hero" class="hero">
   <div class="hero-content">
+    <img src="headshot.jpg" alt="Andy Hicks" class="hero-photo">
     <h1>Andy Hicks</h1>
     <p class="subtitle">Astronomy PhD Candidate at Yale University</p>
     <p class="tagline">Studying dwarf galaxy formation and evolution using resolved star kinematics</p>
@@ -36,7 +38,7 @@
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="section">
+<section id="about" class="section fade-in">
   <h2>About Me</h2>
   <div class="section-content">
     <p>
@@ -53,36 +55,39 @@
 </section>
 
 <!-- RESEARCH -->
-<section id="research" class="section section-alt">
+<section id="research" class="section section-alt fade-in">
   <h2>Research</h2>
   <div class="section-content">
-    <div class="research-item">
-      <h3>Dwarf Galaxy Formation & Evolution</h3>
-      <p>
-        I use resolved star kinematics to study how dwarf galaxies form and
-        evolve, with the goal of better understanding small-scale structure
-        formation and the role of dark matter in low-mass systems.
-      </p>
-    </div>
+    <div class="research-grid">
+      <div class="research-card">
+        <div class="research-card-icon">✦</div>
+        <h3>Dwarf Galaxy Formation & Evolution</h3>
+        <p>
+          I use resolved star kinematics to study how dwarf galaxies form and
+          evolve, with the goal of better understanding small-scale structure
+          formation and the role of dark matter in low-mass systems.
+        </p>
+      </div>
 
-    <div class="research-item">
-      <!-- Placeholder: add a second project or a publication list here -->
-      <h3>Publications</h3>
-      <ul class="pub-list">
-        <li>
-          <!-- Example format:
-          <strong>Hicks, A.</strong> et al. (2026). "Title of Paper."
-          <em>Journal Name</em>. <a href="#">[link]</a>
-          -->
-          <em>Publications coming soon — check back for updates.</em>
-        </li>
-      </ul>
+      <div class="research-card">
+        <div class="research-card-icon">✦</div>
+        <h3>Publications</h3>
+        <ul class="pub-list">
+          <li>
+            <!-- Example format:
+            <strong>Hicks, A.</strong> et al. (2026). "Title of Paper."
+            <em>Journal Name</em>. <a href="#">[link]</a>
+            -->
+            <em>Publications coming soon — check back for updates.</em>
+          </li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- CV -->
-<section id="cv" class="section">
+<section id="cv" class="section fade-in">
   <h2>Curriculum Vitae</h2>
   <div class="section-content cv-content">
     <p>You can download my full CV below.</p>
@@ -92,13 +97,13 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="section section-alt">
+<section id="contact" class="section section-alt fade-in">
   <h2>Contact</h2>
   <div class="section-content contact-content">
     <p>Feel free to reach out — I'm always happy to connect.</p>
     <div class="contact-links">
       <a href="mailto:andrew.hicks@yale.edu">Email</a>
-      <a href="https://github.com/ahicks7778" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/ahicks778" target="_blank" rel="noopener">GitHub</a>
       <a href="#" target="_blank" rel="noopener">LinkedIn <span class="placeholder-note">(add your URL)</span></a>
     </div>
   </div>
@@ -108,5 +113,6 @@
   <p>&copy; 2026 Andy Hicks. Built with care.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
